@@ -1,7 +1,6 @@
+- Before doing this you need to [Settings](/Md-Atiqur-Rahman/MigrationClassGenerator/wiki/1.-Settings)
 
-# Use this app as a global tool.
-
-  ***Install global tool***
+  ### Install global tool
 
   - Find out where is your nupkg ,or to find your nupkg type this command
   - `dir` or `dir Foldername debug`
@@ -14,10 +13,11 @@ or
 or
    - `dotnet tool install --global --add-source ./bin/Release MigrationClassGenerator`
 
-***To get the final output as your own command***
+### To get the final output as your own command
+
    - `migrate-mongo --create <classname>`
 
- ***Uninstall global tool***
+ ### Uninstall global tool
 
    - `dotnet tool uninstall --global MigrationClassGenerator`
   
